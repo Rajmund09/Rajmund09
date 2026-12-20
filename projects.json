@@ -892,6 +892,23 @@
       "repository_url": "https://github.com/Rajmund09/whatsapp-ai-auto-reply-bot",
       "live_demo": null,
       "demo_url": null
+    },
+    {
+      "id": 48,
+      "name": "Gyesangi",
+      "slug": "gyesangi",
+      "type": "Android Calculator",
+      "category": "Mobile Apps",
+      "summary": "Jetpack Compose Android calculator with expression evaluation, scientific controls, history, themes, and precision formatting.",
+      "description": "Calibre is a Kotlin Android calculator app built with Jetpack Compose, featuring expression parsing, BigDecimal arithmetic, calculation history, theme controls, and a polished Material 3 interface.",
+      "languages": ["Kotlin"],
+      "topics": ["android", "kotlin", "jetpack-compose", "calculator", "material-design", "bigdecimal"],
+      "status": "active",
+      "featured": false,
+      "stars": 0,
+      "repository_url": "https://github.com/Rajmund09/Gyesangi",
+      "live_demo": null,
+      "demo_url": null
     }
   ],
   "skills": {
@@ -974,17 +991,17 @@
     ]
   },
   "stats": {
-    "total_projects": 47,
-    "total_repositories": 47,
-    "active_projects": 47,
+    "total_projects": 48,
+    "total_repositories": 48,
+    "active_projects": 48,
     "total_stars": 136,
-    "average_stars_per_project": 2.89,
+    "average_stars_per_project": 2.83,
     "programming_languages": 9,
     "most_used_language": "Python",
     "secondary_languages": ["HTML", "CSS"],
     "web_projects": 16,
     "ai_ml_projects": 14,
-    "mobile_apps": 3,
+    "mobile_apps": 4,
     "desktop_applications": 4,
     "games_entertainment": 5,
     "frontend_ui_projects": 10,
@@ -1052,11 +1069,12 @@
       ]
     },
     "Mobile Apps": {
-      "count": 3,
+      "count": 4,
       "projects": [
         "AgroChat",
         "AgroBrain360-app",
-        "agrobrain360-app-prototype"
+        "agrobrain360-app-prototype",
+        "Gyesangi"
       ]
     },
     "Games & Entertainment": {
@@ -1087,13 +1105,13 @@
   },
   "metadata": {
     "profile_url": "https://github.com/Rajmund09",
-    "generated_date": "2026-10-26",
-    "last_updated": "2026-10-26",
+    "generated_date": "2026-12-20",
+    "last_updated": "2026-12-20",
     "analysis_status": "Complete GitHub Analysis",
     "profile_completeness": "100%",
     "documentation_status": "Comprehensive",
     "version": "2.3",
     "analysis_quality": "High-confidence portfolio review based on the full public repository inventory",
-    "public_repository_count_verified": 47
+    "public_repository_count_verified": 48
   }
 }
