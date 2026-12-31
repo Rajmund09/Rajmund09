@@ -1,53 +1,49 @@
-<img src="assets/hero.svg" width="100%" alt="Prabhu Shankar Mund, AI/ML developer and full-stack builder">
+<img src="assets/hero.gif" width="100%" alt="Raj (Prabhu Shankar Mund). I build things, some of them think. AI/ML and full-stack, Odisha.">
 
 <p align="center">
-  <a href="https://prabhu-shankar-portfolio.vercel.app">Portfolio</a> &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/rajmund09">LinkedIn</a> &nbsp;&nbsp;
-  <a href="mailto:prabhushankarmund@gmail.com">Email</a>
+<a href="https://prabhu-shankar-portfolio.vercel.app">portfolio</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/prabhushankar-mund-216a5634a/">linkedin</a> &nbsp;·&nbsp;
+<a href="mailto:prabhushankarmund@gmail.com">email</a>
 </p>
 
-I’m a BCA student at Centurion University, Bhubaneswar (CGPA 9.43/10). I like taking an idea all the way to something people can use, with AI, data and the web. I also work as an AI evaluator and trainer on Handshake AI, Outlier and DataAnnotation.
-
-## The gallery
+<p align="center"><i>bca student at centurion university, 9.43 cgpa.<br>not loud about it.</i></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://github.com/Rajmund09/agrobrain-360"><img src="assets/agrobrain.svg" width="100%" alt="agrobrain"></a>
-<a href="https://github.com/Rajmund09/RealityFrame"><img src="assets/realityframe.svg" width="100%" alt="realityframe"></a>
-<a href="https://github.com/Rajmund09/THING-Voice-Assistant"><img src="assets/thing.svg" width="100%" alt="thing"></a>
-<a href="https://github.com/Rajmund09/67-game"><img src="assets/67game.svg" width="100%" alt="67game"></a>
-
+<a href="https://github.com/Rajmund09/RealityFrame"><img src="assets/realityframe.png" width="100%" alt="realityframe"></a>
+<a href="https://github.com/Rajmund09/churnguard-ml"><img src="assets/churnguard.png" width="100%" alt="churnguard"></a>
+<a href="https://github.com/Rajmund09/TOKEN.GATE"><img src="assets/tokengate.png" width="100%" alt="tokengate"></a>
+<img src="assets/msbt.png" width="100%" alt="msbt">
 </td>
 <td width="50%" valign="top">
-
-<a href="https://github.com/Rajmund09/churnguard-ml"><img src="assets/churnguard.svg" width="100%" alt="churnguard"></a>
-<a href="https://github.com/Rajmund09/MSBT"><img src="assets/msbt.svg" width="100%" alt="msbt"></a>
-<a href="https://github.com/Rajmund09/THERsenel"><img src="assets/thersenel.svg" width="100%" alt="thersenel"></a>
-<a href="https://github.com/Rajmund09/SegmentIQ"><img src="assets/segmentiq.svg" width="100%" alt="segmentiq"></a>
-
+<a href="https://github.com/Rajmund09/agrobrain-360"><img src="assets/agrobrain.png" width="100%" alt="agrobrain"></a>
+<a href="https://github.com/Rajmund09/THERsenel"><img src="assets/thersenel.png" width="100%" alt="thersenel"></a>
+<a href="https://github.com/Rajmund09/SegmentIQ"><img src="assets/segmentiq.png" width="100%" alt="segmentiq"></a>
+<a href="https://github.com/Rajmund09/THING-Voice-Assistant"><img src="assets/thing.png" width="100%" alt="thing"></a>
 </td>
 </tr>
 </table>
 
-Also on the shelf: [VIRALYTIX](https://github.com/Rajmund09/VIRALYTIX), [Cleany](https://github.com/Rajmund09/Cleany), [AgroChat](https://github.com/Rajmund09/AgroChat), [TradeVision AI](https://github.com/Rajmund09/TradeVision_AI), [TOKEN.GATE](https://github.com/Rajmund09/TOKEN.GATE), [NeuroBrand](https://github.com/Rajmund09/neurobrand-site) and [Card Builder Pro](https://github.com/Rajmund09/card-builder-pro).
+<p align="center"><sub>
+also lying around: <a href="https://github.com/Rajmund09/AgroChat">agrochat</a>, <a href="https://github.com/Rajmund09/Cleany">cleany</a>, <a href="https://github.com/Rajmund09/VIRALYTIX">viralytix</a>, <a href="https://github.com/Rajmund09/67-game">67 game</a>, <a href="https://github.com/Rajmund09/Mini-Banking-System">mini banking system</a>,<br>
+<a href="https://manoj-kirana-store.netlify.app">a website for a local grocery store</a>, and investintel ai (backend, team of four)
+</sub></p>
 
-## My palette
+<img src="assets/night.gif" width="100%" alt="After hours: AI evaluation for Handshake AI, Outlier and DataAnnotation, tiny games and 3D videos.">
 
-**Code** in Python, JavaScript, TypeScript, Java and C++.<br>
-**Build** with React, Flask, Express, Flutter and Docker.<br>
-**Think** with scikit-learn, XGBoost, pandas and OpenCV.<br>
-**Store** in PostgreSQL, MySQL and MongoDB.
+### the toolbox
 
-## Along the way
+`python` `java` `c++` `javascript` `typescript` `sql`<br>
+`react` `node` `flask` `fastapi` `flutter`<br>
+`pytorch` `scikit-learn` `xgboost` `opencv` `mediapipe`<br>
+`postgresql` `mysql` `mongodb` `docker` `linux`
 
-- AI intern at Codec Technologies (2026)
-- Data analytics intern at Thiranex
-- Web development intern at Campus Technology / Times of India Group
-- Data analytics job simulations from Deloitte and Quantium
-- Hackathons: Trithon and Codenexus 2K26
+### places i’ve been
 
-## Say hello
+**codec technologies**, ai intern, jun to aug 2026<br>
+**thiranex**, data analytics intern, may to jun 2026<br>
+**campus technology (times of india group)**, web dev intern, jun to jul 2025<br>
+**trithon 2026**, 24-hour hackathon, selected from 250+ teams
 
-I’m open to internships, placements, freelance work and good collaborations. [Write to me](mailto:prabhushankarmund@gmail.com).
+<p align="center"><i>open to internships, placements and good ideas. say hi, or don’t. (please do.)</i></p>
